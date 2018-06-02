@@ -14,3 +14,22 @@ To make combat in this game more interesting, there will be multiple ways to att
 - EMP warhead - On impact with its target, will release a powerful electric pulse, shorting out any electronics.  To those not prepared for this, can disable the entire ship.  Generally disables a single part.  Heavy-metal armor is immune to this (since it has no electronics).
 - Anti-shield warheads - When used on shields, sends a feedback loop into the shield projectors, disabling them.  Ineffective on anything else.  Shields can be upgraded with repair modules to regenerate projectors, or bypass the feedback loop by turning off and back on.
 - Cyber crack warhead - When used on electronic-based parts, will hack into their systems and attempt to take over the part.  When successful, this virus will continue trying to take over other connected parts.  If the victim isn't prepared for this, will take over the entire ship, turning it to work for you instead of your enemies. Ship parts can be equipped with cyber security measures to prevent such attacks.
+
+Player ships will have a lot of parts that can be added to them.  Each part will have a specific role on the ship, and will come in all shapes and sizes.  Not all part types will be available starting out (for example, shields); early ones may cost a lot to construct, power and maintain.  The more parts a player's ship has, the heavier it'll be, needing more thruster power, or just move slower. Here are some ideas for ship parts:
+
+- Core: All ships have a core, where everything connects to.  This basically houses the pilot.  If this part is destroyed, the remainder of the ship will become inactive (making for easy parts to grab).
+- Engine: Produces power for the ship.  The fuel source for this can vary, from gasoline engines to fusion reactors and beyond.  Ships will try to save power whenever it can, since fuel can sometimes be hard to come by.  Each part will consume a variable amount of power, based on what it is doing.
+- Capacitors: Batteries used to manage power fluxuations.  Some engines take time to 'rev up' to handle power output of certain parts. These batteries will cover the power shortage until the engines can catch up.  When batteries drain of power, they too will request power until they have filled up.  All batteries require some power flow for themselves to maintain their power levels.
+- Armor: Heavy metal armor will be a good defensive choice for any ship, large or small.  However, they are rather heavy, and can weigh down a ship if the player isn't careful.
+- Shield projectors: Generates a bubble-type shield to block any incoming fire. Shields can only handle so much abuse before they go down; many shield types will be able to regenerate in short time.  Placement of shields will be important, as they may not always cover the entire ship.
+- Part protectors: (We may opt to leave this out, based on effects of gameplay) Generates a defensive shield on a single (other) part.  Protectors can be defeated by continuous fire, and can only protect parts for so long before they have to turn off to reset.
+- Thruster: Basic device to shift your ship around.  Ships can be loaded with many thrusters to aid in movement.
+- Chemical cannons: Covers all weapons using chemical explosives to launch their weapon payloads.
+- Rail cannons: Covers all weapons using magnetic rails to launch their payloads.
+- Missile launchers: Covers all weapons that aren't fired from a cannon, such as rockets, missiles, even bombs
+- Storage units: Stores all the items your ship is currently carrying but not using.  Storage capacity can be increased by adding more units, but this can slow down your ship fairly easily.  Cannot hold gasses or fluids.
+- Fluid storage: Stores any gasses or fluids your ship may be carrying. However, can only hold 1 type per unit.
+- Ammo assemblers: Turns scrap metal and other materials into usable ammo.  Ammo types produced by this can range between metal spheres to sophisticated smart missiles, depending on how capable the assembler is.
+- Scrap makers: Turns unwanted or broken parts into scrap metal and other materials, for use in building other things with it.  These require power to run, and can be turned off during combat.
+- Component makers: Turns scrap and other materials into part components or whole parts.  Components that the player wishes to build must be broken down by this to determine how it works.  It may take several tries to properly scan and produce the part the player wishes to build.
+
