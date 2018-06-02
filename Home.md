@@ -13,6 +13,7 @@ To make combat in this game more interesting, there will be multiple ways to att
 - Acidic warheads - Burns targets with acid, slowly eating away armor and parts.  Acid explosions generally spray acids in an area; this can pose a hazard to your own ship.
 - EMP warhead - On impact with its target, will release a powerful electric pulse, shorting out any electronics.  To those not prepared for this, can disable the entire ship.  Generally disables a single part.  Heavy-metal armor is immune to this (since it has no electronics).
 - Anti-shield warheads - When used on shields, sends a feedback loop into the shield projectors, disabling them.  Ineffective on anything else.  Shields can be upgraded with repair modules to regenerate projectors, or bypass the feedback loop by turning off and back on.
+- Lasers - Shoots light at enemy targets, burning them.  Light travels instantly from source to target, but can be easily deflected with shields, and usually requires a lot of power.
 - Cyber crack warhead - When used on electronic-based parts, will hack into their systems and attempt to take over the part.  When successful, this virus will continue trying to take over other connected parts.  If the victim isn't prepared for this, will take over the entire ship, turning it to work for you instead of your enemies. Ship parts can be equipped with cyber security measures to prevent such attacks.
 
 Player ships will have a lot of parts that can be added to them.  Each part will have a specific role on the ship, and will come in all shapes and sizes.  Not all part types will be available starting out (for example, shields); early ones may cost a lot to construct, power and maintain.  The more parts a player's ship has, the heavier it'll be, needing more thruster power, or just move slower. Here are some ideas for ship parts:
@@ -27,6 +28,7 @@ Player ships will have a lot of parts that can be added to them.  Each part will
 - Chemical cannons: Covers all weapons using chemical explosives to launch their weapon payloads.
 - Rail cannons: Covers all weapons using magnetic rails to launch their payloads.
 - Missile launchers: Covers all weapons that aren't fired from a cannon, such as rockets, missiles, even bombs
+- Counter-measure missiles: Fires smaller-sized missiles that are used to intercept incoming fire.  Larger, slower-moving weapons are easier to hit and destroy than fast-moving or small ones.  Will usually not be used against rapid-fire weapons (like machine-gun fire).
 - Storage units: Stores all the items your ship is currently carrying but not using.  Storage capacity can be increased by adding more units, but this can slow down your ship fairly easily.  Cannot hold gasses or fluids.
 - Fluid storage: Stores any gasses or fluids your ship may be carrying. However, can only hold 1 type per unit.
 - Ammo assemblers: Turns scrap metal and other materials into usable ammo.  Ammo types produced by this can range between metal spheres to sophisticated smart missiles, depending on how capable the assembler is.
